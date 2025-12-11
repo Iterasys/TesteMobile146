@@ -1,0 +1,43 @@
+Testes Mobile
+
+Tipos de Dispositivos
+- Telemóvel (celular/smartphone)
+- Tablet
+- Vestiveis (relogio, pulseira)
+- Multimidia para carros
+- TVs (smart)
+- Eletrodomésticos
+
+Sistemas Operacionais:
+- Android (Linux) ***
+- iOS (Apple)
+
+Tipos de Aplicativos:
+- WebDAV / Site que parece um aplicativo
+- Nativo (feito especificamente para Android ou iOS)
+- Hibrido (gerador de aplicativos)
+
+Pré-requisitos:
+- Computadores ou notebooks
+  - processador i5 ou superior, de 10a geração em diante (últimos 5 anos)
+  - memória RAM: 16 Gb
+  - disco rigido: 512 GB, melhor 1 Tb ou superior
+  - suporte a HyperThreading / Virtualização (processador / placa mãe)
+  - Computador Mac pode executar aplicativos para Mac, Windows e Linux
+  - Computador Windows ou Linux, só executa aplicativos Windows e Linux
+- Softwares
+  - SDK (Kit de Desenvolvimento de Software), varia conforme a versão do Android
+  - Emulador (máquina virtual configurada como um Telemóvel)
+  ---> SDK e Emulador são encontrados no Android Studio
+  ---> Após instalar o Android Studio, é necessário realizar a configuração da váriaveis de sistema
+
+Passo a Passo:
+1 - Instalar o aplicativo que desejamos testar no emulador
+2 - Instalar o Apk Info no emulador
+3 - Instalar o Appium Server/Services através do VS Code (terminal Bash)
+4 - Obter o AppPackage e AppActivity do aplicativo alvo através do Apk Info
+5 - Instalar o Appium Inspector
+6 - Com o serviço/servidor Appium executando e o emulador aberto, utilizar as informações obtidas
+    com o Apk Info para configurar as Desired Capabilities / Options, e obter os localizadores dos
+    elementos da interface do aplicativo e/ou gravar um script (limitado atualmente)
+
